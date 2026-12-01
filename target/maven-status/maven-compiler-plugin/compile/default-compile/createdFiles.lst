@@ -1,0 +1,12 @@
+base\BaseTest.class
+utils\AllureEnvironmentManager.class
+base\DriverFactory.class
+utils\ExcelReader.class
+pages\admin_suite\ADM_003_AddUserWithValidInformation.class
+utils\ConfigReader.class
+pages\login_suite\LoginPage.class
+pages\admin_suite\ADM_001_TestAdminTabAndUserManagementHeaderVisibility.class
+utils\ExtentReportsManager.class
+pages\admin_suite\ADM_002_VerifyUserManagementPageLoads.class
+utils\HybridStepLogger.class
+utils\LocatorReader.class

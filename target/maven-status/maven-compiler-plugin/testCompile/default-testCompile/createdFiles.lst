@@ -1,0 +1,3 @@
+tests\Login_Suite_Tests.class
+tests\Admin_Suite_Tests.class
+tests\BrowserLaunchTest.class

@@ -1,0 +1,13 @@
+C:\Users\User\QA-Automation-Projects\Selenium_Framework_Project_OrangeHRM\orangehrm_framework\src\main\java\base\BaseTest.java
+C:\Users\User\QA-Automation-Projects\Selenium_Framework_Project_OrangeHRM\orangehrm_framework\src\main\java\base\DriverFactory.java
+C:\Users\User\QA-Automation-Projects\Selenium_Framework_Project_OrangeHRM\orangehrm_framework\src\main\java\pages\admin_suite\ADM_001_TestAdminTabAndUserManagementHeaderVisibility.java
+C:\Users\User\QA-Automation-Projects\Selenium_Framework_Project_OrangeHRM\orangehrm_framework\src\main\java\pages\admin_suite\ADM_002_VerifyUserManagementPageLoads.java
+C:\Users\User\QA-Automation-Projects\Selenium_Framework_Project_OrangeHRM\orangehrm_framework\src\main\java\pages\admin_suite\ADM_003_AddUserWithValidInformation.java
+C:\Users\User\QA-Automation-Projects\Selenium_Framework_Project_OrangeHRM\orangehrm_framework\src\main\java\pages\login_suite\LoginPage.java
+C:\Users\User\QA-Automation-Projects\Selenium_Framework_Project_OrangeHRM\orangehrm_framework\src\main\java\utils\AllureEnvironmentManager.java
+C:\Users\User\QA-Automation-Projects\Selenium_Framework_Project_OrangeHRM\orangehrm_framework\src\main\java\utils\ConfigReader.java
+C:\Users\User\QA-Automation-Projects\Selenium_Framework_Project_OrangeHRM\orangehrm_framework\src\main\java\utils\ExcelReader.java
+C:\Users\User\QA-Automation-Projects\Selenium_Framework_Project_OrangeHRM\orangehrm_framework\src\main\java\utils\ExtentReportsManager.java
+C:\Users\User\QA-Automation-Projects\Selenium_Framework_Project_OrangeHRM\orangehrm_framework\src\main\java\utils\HybridStepLogger.java
+C:\Users\User\QA-Automation-Projects\Selenium_Framework_Project_OrangeHRM\orangehrm_framework\src\main\java\utils\LocatorReader.java
+C:\Users\User\QA-Automation-Projects\Selenium_Framework_Project_OrangeHRM\orangehrm_framework\src\main\java\utils\TestNGListener.java
