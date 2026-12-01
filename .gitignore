@@ -1,0 +1,49 @@
+
+# Maven build output
+**/target/
+**/out/
+
+# Java compiled files
+*.class
+*.jar
+*.war
+
+# IDE files - VS Code
+.vscode/*
+!.vscode/extensions.json
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# Logs
+*.log
+logs/
+
+# Test reports
+allure-results/
+allure-report/
+**/surefire-reports/
+**/failsafe-reports/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Sensitive configuration (if applicable)
